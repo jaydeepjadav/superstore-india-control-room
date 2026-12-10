@@ -1,0 +1,91 @@
+{
+ "week": "23\u201329 Nov 2026",
+ "sales": 2978290.3,
+ "sales_prev": 3556651.15,
+ "profit": 343055.80000000005,
+ "profit_prev": 390146.74,
+ "margin": 0.11518548074376768,
+ "repeat_share": 0.6667230356960167,
+ "repeat_prev": 0.6629944435230878,
+ "avg_disc": 0.08685897435897437,
+ "avg_disc_prev": 0.0827054794520548,
+ "flagged": 25,
+ "confirmed": 15,
+ "ontime": 0.924187725631769,
+ "ontime_prev": 0.9078212290502793,
+ "late": 21,
+ "shipped": 277,
+ "east_late_share": 0.3333333333333333,
+ "cat": {
+  "Furniture": 96058.14,
+  "Office Supplies": 98802.25,
+  "Technology": 148195.41
+ },
+ "oct_profit": 1739756.2999999998,
+ "returns": {
+  "opened": 19,
+  "closed": 19,
+  "closed_on": 18,
+  "pct": 0.9473684210526315,
+  "still_open": 13,
+  "overdue": 1
+ },
+ "regions": [
+  {
+   "region": "East",
+   "flags": 1,
+   "ontime": 0.8157894736842105,
+   "margin": 0.16673215199786107,
+   "profit": 82098.96999999999,
+   "sales": 492400.35,
+   "lines_shipped": 38,
+   "need": true,
+   "triggers": "on-time"
+  },
+  {
+   "region": "Central",
+   "flags": 7,
+   "ontime": 0.8947368421052632,
+   "margin": 0.006577809526611357,
+   "profit": 793.7400000000001,
+   "sales": 120669.34999999999,
+   "lines_shipped": 19,
+   "need": true,
+   "triggers": "margin,flags"
+  },
+  {
+   "region": "West",
+   "flags": 2,
+   "ontime": 0.9863013698630136,
+   "margin": 0.1042452312447664,
+   "profit": 114444.46999999999,
+   "sales": 1097838.9000000001,
+   "lines_shipped": 73,
+   "need": false,
+   "triggers": ""
+  },
+  {
+   "region": "South",
+   "flags": 1,
+   "ontime": 0.9036144578313253,
+   "margin": 0.12486384877034663,
+   "profit": 76362.06,
+   "sales": 611562.6000000001,
+   "lines_shipped": 83,
+   "need": false,
+   "triggers": ""
+  },
+  {
+   "region": "North",
+   "flags": 4,
+   "ontime": 0.953125,
+   "margin": 0.10575562681843209,
+   "profit": 69356.56,
+   "sales": 655819.1,
+   "lines_shipped": 64,
+   "need": false,
+   "triggers": ""
+  }
+ ],
+ "n_need": 2
+}
